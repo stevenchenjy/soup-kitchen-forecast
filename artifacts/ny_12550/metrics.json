@@ -1,19 +1,19 @@
 {
   "overall": {
-    "MAE": 13.474210469018951,
-    "RMSE": 17.495558006865625,
-    "MAPE": 0.10309921190768212,
-    "Bias": 0.4650950811643785,
-    "P90AbsError": 29.45237213066793,
-    "BacktestRows": 362
+    "MAE": 13.480121304324351,
+    "RMSE": 17.49066705925116,
+    "MAPE": 0.10317377431025229,
+    "Bias": 0.42078395508712363,
+    "P90AbsError": 29.44083623076807,
+    "BacktestRows": 363
   },
   "sat": {
-    "MAE": 13.389866039041639,
-    "RMSE": 17.13231038374336,
-    "MAPE": 0.11663807854630213,
-    "Bias": 0.9131900478808352,
-    "P90AbsError": 29.471069701351702,
-    "BacktestRows": 183
+    "MAE": 13.401985482769016,
+    "RMSE": 17.124451487451786,
+    "MAPE": 0.11671159640224973,
+    "Bias": 0.8233366036810529,
+    "P90AbsError": 29.47017449250371,
+    "BacktestRows": 184
   },
   "sun": {
     "MAE": 13.560439690727598,
@@ -24,7 +24,7 @@
     "BacktestRows": 179
   },
   "_f6_package_provenance": {
-    "package_id": "ny_12550_f6_nightly_2026-11-29_c26ba392cf8b_r46499845127a1_v1",
+    "package_id": "ny_12550_f6_nightly_2026-12-05_34b6d64591bd_r47670637799a1_v1",
     "model_package_schema_version": 2,
     "feature_set_id": "F6_COMPACT_SELECTED",
     "feature_order_sha256": "dac868ae1a739cbee55443a953c6ab5c45876e158e40b57300ffe1c9607f7419",
